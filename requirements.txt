@@ -1,0 +1,6 @@
+# Core dependencies
+colorama>=0.4.6  # Cross-platform colored terminal output
+tqdm>=4.66.0     # Progress bars
+
+# Optional: For async scanning (future enhancement)
+# aiohttp>=3.9.0
